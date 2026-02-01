@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A Special Gift 🎁</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <canvas id="sparkles"></canvas>
+
+    <div class="gift-box" onclick="openGift()">
+        <div class="lid">
+            <div class="ribbon"></div>
+            <span class="tap-text">Tap to Open 🎁</span>
+        </div>
+        
+        <div class="box-base"></div>
+        
+        <div class="surprise">
+            <img src="photo.jpeg.jpeg" alt="Valentine Photo" class="user-photo">
+            <h2>You're My Favorite Gift! 💖</h2>
+            <p>Happy Valentine's Day!</p>
+        </div>
+    </div>
+
+    <audio id="valentineMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

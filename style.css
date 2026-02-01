@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ff758c;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+#sparkles { position: absolute; z-index: 0; }
+
+.gift-box {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.lid {
+    position: absolute;
+    width: 320px;
+    height: 70px;
+    background: #e91e63;
+    top: -10px;
+    left: -10px;
+    z-index: 3;
+    border-radius: 10px;
+    transition: all 0.8s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.tap-text { color: white; font-weight: bold; font-size: 1.2rem; }
+
+/* Lid flies up and rotates when opened */
+.gift-box.open .lid {
+    transform: translateY(-200px) rotate(-15deg);
+    opacity: 0;
+}
+
+.box-base {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: #c2185b;
+    z-index: 1;
+    border-radius: 0 0 15px 15px;
+}
+
+.surprise {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 10px;
+    z-index: 2;
+    transform: scale(0.2);
+    transition: 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    opacity: 0;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.gift-box.open .surprise {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+.user-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #ff758c;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
